@@ -58,7 +58,7 @@ Local Storage Guard reports 8.5 GiB free versus 34 GiB required; no heavy local
 operation is authorized by this packet. Public npm publication remains separate.
 
 The first run 43011554260 failed and is preserved in the
-[repair record](../fixes/native-loop-buffer.md). Do not rerun hosted checks on
+[repair record](../fixes/2026/11-11/native-loop-buffer.md). Do not rerun hosted checks on
 the old deployment. A real loop-buffer source repair and its separate release
 regression gate precede the next four-case hosted invocation.
 

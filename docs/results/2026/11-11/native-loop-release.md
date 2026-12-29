@@ -3,7 +3,7 @@
 11 November 2026. [Run 43012905409](https://github.com/alvarovillalbaa/sonant/actions/runs/43012905409),
 job 130496683009, succeeded at source `3f3d53490d33e7cc226725ec8c680b8f34a7d613`
 through activation `8fab686f66ffb39793b78e649c7feb5d9bd7aa39`.
-The [buffer repair](../../../fixes/native-loop-buffer.md) assigns the native
+The [buffer repair](../../../fixes/2026/11-11/native-loop-buffer.md) assigns the native
 source's chosen buffer once, fixing the padded looping-cue error.
 
 All **35 package/integration cases**, **44 browser scenarios** and **five Firefox

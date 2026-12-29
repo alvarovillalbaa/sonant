@@ -116,13 +116,13 @@ distinguishes the source repair from the older verified 0.1.0 package. The
 browser matrix predates that small status callout; its provider build and public
 bundle checks are separate evidence. No new npm version was published.
 
-The later [native loop buffer repair](docs/fixes/native-loop-buffer.md) also
+The later [native loop buffer repair](docs/fixes/2026/11-11/native-loop-buffer.md) also
 passed its [release gate](docs/results/2026/11-11/native-loop-release.md): 35
 package/integration cases, 44 browser scenarios including four actual native
 loop regressions, and five Firefox cold starts. The published 0.1.0 package
 does not contain this source repair; its registry release remains pending.
 
-The [mobile trace layout repair](docs/fixes/trace-label-containing-block.md)
+The [mobile trace layout repair](docs/fixes/2026/11-11/trace-label-containing-block.md)
 also passed [35 package tests,44 browser cases and five cold starts](docs/results/2026/11-11/trace-layout-release.md).
 Its four native navigation cases now verify viewport containment and actual
 post-navigation exports, using touch on mobile. The subsequent
