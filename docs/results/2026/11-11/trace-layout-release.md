@@ -12,7 +12,7 @@ native taps. The actual geometry is1280/1280 on desktop Chromium/Firefox/WebKit,
 and390/390 on mobile Chromium, all visual offsetTop0. Every browser identity has
 one passing result, with no skipped, unexpected, flaky cases or retries.
 
-The [localized repair](../../../fixes/trace-label-containing-block.md) adds a
+The [localized repair](../../../fixes/2026/11-11/trace-label-containing-block.md) adds a
 positioning context to the existing trace scroller. The escaping absolute hidden
 heading stays locally contained; the semantic label and table's horizontal
 scroll remain. The ineffective route-timing candidate was removed. Compared

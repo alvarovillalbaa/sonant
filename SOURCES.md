@@ -10,4 +10,4 @@ Last updated: 2026-10-15
 - Font packages: DM Sans Variable and IBM Plex Mono, distributed by Fontsource under upstream OFL licenses. Runtime dependencies and exact versions are recorded in the lockfile.
 - [npm staged publishing](https://docs.npmjs.com/staged-publishing/): inspected during release verification to distinguish the temporary `0.0.0-stage` placeholder from the approved, installable release.
 
-The supplied research's suggested later features are retained as context in the [product scope](../specs/product.md), not advertised as implemented.
+The supplied research's suggested later features are retained as context in the [product scope](docs/specs/product.md), not advertised as implemented.

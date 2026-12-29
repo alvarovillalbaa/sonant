@@ -14,7 +14,7 @@ Read `README.md`, `docs/specs/product.md`, and the closest source before editing
 - Tests live under `tests/unit`, `tests/integration`, and `tests/e2e`; fixture data is synthetic T2.
 - Verify relevant changes with `npm run check`, `npm test`, `npm run build:site`, and browser checks when authorized. Always use `git diff --check`.
 - Read `docs/runbooks/release.md` before publishing. Never expose registry credentials or add them to source.
-- Durable sources, specs, references, results, and runbooks live under `docs/` following AFS naming. Keep evidence distinct from claims about live releases.
+- Use [SOURCES.md](SOURCES.md) for provenance, [REFERENCES.md](REFERENCES.md) for navigation and [GAPS.md](GAPS.md) for evidence limits. Keep specs, results and runbooks under `docs/`. Keep evidence distinct from claims about live releases.
 
 Current focused authority (4 November 2026): the owner's repeated “I approve
 everything / Keep going / Do all the work” clears the prepared cancellation

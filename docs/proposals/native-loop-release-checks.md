@@ -2,7 +2,7 @@
 
 11 November 2026. The first hosted packet exposed a real native loop provider
 error and separate harness failures. Preserve its immutable originals and
-[repair rationale](../fixes/native-loop-buffer.md). The owner's standing approval
+[repair rationale](../fixes/2026/11-11/native-loop-buffer.md). The owner's standing approval
 covers this necessary source fix and focused release gate without another ask.
 
 Use one public Ubuntu 24.04 job, twenty-minute maximum, exact immutable source
@@ -39,7 +39,7 @@ retains the failure; no execution or cleanup pass is inferred.
 
 The second activation passed all 35/44/5 checks and the buffer repair was
 published/deployed at `54ae94d0`. The later hosted diagnostics exposed a separate
-mobile navigation geometry failure. The [route-scroll candidate](../fixes/route-scroll-commit.md)
+mobile navigation geometry failure. The [route-scroll candidate](../fixes/2026/11-11/route-scroll-commit.md)
 moves scrolling after DOM commit. The same four native loop matrix cases now
 also assert viewport recovery and real post-navigation trace download, with
 native touch on mobile. Run the same release commands and unchanged case count
