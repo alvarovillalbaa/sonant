@@ -4,6 +4,28 @@
 > **Project family:** [UI Libraries](https://github.com/alvarovillalbaa#ui-libraries) · **Area:** Interface sounds
 <!-- project-family:end -->
 
+**Should this interaction make a sound?** Follow the decision behind a single cue and see why a quiet interface sometimes wins.
+
+[Interactive example](docs/launch/index.html) · [Watch 30 seconds](docs/launch/demo.mp4) · [Five workflows](docs/launch/use-cases.md) · [Contribute](CONTRIBUTING.md) · [License](LICENSE)
+
+[![Sonant offline example showing confirm a save](docs/launch/preview.png)](docs/launch/demo.mp4)
+
+### Try the example
+
+Download [index.html](docs/launch/index.html) with **Download raw file** and open it locally. Select **Confirm a save**, then set **Environment** to **Speech active**. A spoken sentence can take priority over a save cue. Save the example as JSON to inspect the inputs and result. The film shows this standalone example. No login, installation or API key is required.
+
+This silent policy exercise uses illustrative timings. Try the linked playground for actual sounds and runtime diagnostics.
+
+### Get started
+
+Add the package in your web project. Use the [playground](https://sonant-beta.vercel.app/) to hear the sound characters and the CLI below for editable recipes.
+
+```sh
+npm install @alvarovillalbaa/sonant
+```
+
+## Project reference
+
 Last updated: 2026-10-15
 
 **A little sound. A lot more feeling.**
